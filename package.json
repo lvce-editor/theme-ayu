@@ -16,7 +16,7 @@
     "singleQuote": true
   },
   "devDependencies": {
-    "@lvce-editor/eslint-config": "^19.0.1",
+    "@lvce-editor/eslint-config": "^19.1.0",
     "@lvce-editor/package-extension": "^3.2.0",
     "@lvce-editor/server": "^0.103.19",
     "@lvce-editor/shared-process": "^0.70.27",
