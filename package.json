@@ -12,6 +12,7 @@
     "lint": "eslint . && prettier --check . && knip --no-config-hints"
   },
   "prettier": {
+    "printWidth": 150,
     "semi": false,
     "singleQuote": true
   },
