@@ -12,11 +12,12 @@
     "lint": "eslint . && prettier --check . && knip --no-config-hints"
   },
   "prettier": {
+    "printWidth": 150,
     "semi": false,
     "singleQuote": true
   },
   "devDependencies": {
-    "@lvce-editor/eslint-config": "^19.1.0",
+    "@lvce-editor/eslint-config": "^19.4.0",
     "@lvce-editor/package-extension": "^3.2.0",
     "@lvce-editor/server": "^0.103.19",
     "@lvce-editor/shared-process": "^0.70.27",
