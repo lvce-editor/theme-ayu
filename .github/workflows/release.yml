@@ -5,8 +5,14 @@ on:
   push:
     tags:
       - 'v[0-9]+.[0-9]+.[0-9]+'
+
+permissions:
+  contents: read
+
 jobs:
   create-release:
+    permissions:
+      contents: write
     name: create-release
     runs-on: ubuntu-24.04
     outputs:
@@ -30,6 +36,8 @@ jobs:
           draft: true
 
   build-release:
+    permissions:
+      contents: write
     name: build-release
     needs: ['create-release']
     runs-on: ubuntu-24.04
